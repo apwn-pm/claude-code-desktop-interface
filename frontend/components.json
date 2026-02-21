@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema.json",
+  "style": "default",
+  "rsc": true,
+  "tsx": true,
+  "alias": {
+    "@/components": "./components",
+    "@/lib": "./lib"
+  },
+  "tailwind": {
+    "config": "tailwind.config.ts",
+    "css": "app/globals.css"
+  }
+}
